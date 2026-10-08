@@ -2,11 +2,11 @@
   "name": "agricom-assurance",
   "version": "1.0.0",
   "private": true,
-  "description": "Agricom Assurance — AgriTech insurance marketing site. Next.js 16 (App Router) + Tailwind CSS.",
+  "description": "Agricom Assurance \u2014 AgriTech insurance marketing site. Next.js 16 (App Router) + Tailwind CSS.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "postinstall": "prisma generate"
